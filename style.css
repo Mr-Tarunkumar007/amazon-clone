@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    border: border-box;/*The padding or the border side is given the element. That size should be count inside the width of that box*/
+    font-family: Arial;
+}
+
+
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;/*Used to display all div into the same line. so (Rigth to Left) will becomes the main axis*/
+    align-items: center;/*Align items along the cross axis*/
+}
+
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+
+.logo{
+    background-image: url("amazon_logo.png");
+    background-size: cover;/*Need to find how it works*/
+    height: 50px;
+    width: 100%;
+}
+
+.border{
+    border: 2px solid transparent;/*It is the part of the border class and used to hover the border the logo and all the div classes uses this it will get the boarder along it while hover on it*/
+}
+
+.border:hover{
+    border: 1.5px solid white;
+}
+
+/*box 2*/
+
+.add-first{
+    color:#cccccc;
+    font-size: 0.85rem;/*we are going the use the size in rems to copare to the root size to make our website more responsive*/
+    margin-left: 15px;/*To make the space between the icon of the location and the deliver to we use margin*/
+}
+
+.add-second{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+
+.address-icon{
+    display: flex;
+    align-items: center;/*Align them into the center heigth wise*/
+}
+
+/*box-3*/
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;/*Border will remove from this*/
+}
+
+.search-input{
+    width:100%;/*To make the input box take the full width of the search box*/
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
